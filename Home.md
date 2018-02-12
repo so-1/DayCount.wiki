@@ -7,3 +7,5 @@ R.Javaのアップデートができない
 　　→再起動で対処  
 など様々なことが起こる
 
+ compile 'com.android.support.constraint:constraint-layout:1.1.0-beta4'  
+をdependencyに入れることも忘れずに
